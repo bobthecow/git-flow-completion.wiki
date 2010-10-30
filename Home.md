@@ -1,1 +1,1 @@
-Currently the git-flow-completion wiki only contains some notes on how to [[install Bash git completion]].
+Currently the git-flow-completion wiki only contains [a link to git-flow](http://github.com/nvie/gitflow) and some notes on how to [[install Bash git completion]].
