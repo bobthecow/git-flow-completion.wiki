@@ -1,0 +1,1 @@
+Currently the git-flow-completion wiki only contains some notes on how to [[install Bash git completion]].
