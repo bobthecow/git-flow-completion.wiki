@@ -17,7 +17,7 @@ By far the easiest way to install both Git and git-completion is via [Homebrew](
 
 ### MacPorts
 
-If you're using MacPorts, then you will need to install git-core with the `+bash_complete` option
+If you're using MacPorts, then you will need to install git-core with the `+bash_completion` option
     
     sudo port install git-core +bash_completion
 
