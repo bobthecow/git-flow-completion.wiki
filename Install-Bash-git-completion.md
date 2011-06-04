@@ -17,11 +17,15 @@ By far the easiest way to install both Git and git-completion is via [Homebrew](
 
 ### MacPorts
 
-If you installed Git via MacPorts, you prob'ly need to do something like this:
+If you're using MacPorts, then you will need to install git-core with the `+bash_complete` option
+    
+    sudo port install git-core +bash_completion
 
-    cp /opt/local/etc/bash_completion.d/git ~/.git-bash-completion.sh
-    echo "[ -f ~/.git-bash-completion.sh ] && . ~/.git-bash-completion.sh" >> ~/.profile
-    . ~/.profile
+And add the following to your `~/.bash_profile` or `~/.profile`
+
+    if [ -f /opt/local/etc/bash_completion ]; then
+        . /opt/local/etc/bash_completion
+    fi
 
 
 ## Ubuntu
