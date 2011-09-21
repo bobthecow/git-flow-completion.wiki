@@ -40,3 +40,5 @@ And add the following to your `~/.bash_profile` or `~/.profile`
 2. Add a .bashrc file to your home directory with the following line (or add this line to existing .bashrc file):
 
     `source ~/git-flow-completion.bash`
+
+*Note:* The steps above have been tested to work with msysgit version 1.7.3.1 and newer, while completion does not function when tested with msysgit version 1.7.0.2. For best results, install the latest version of msysgit.
