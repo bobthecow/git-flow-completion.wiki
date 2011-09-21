@@ -32,3 +32,11 @@ And add the following to your `~/.bash_profile` or `~/.profile`
 
 1. Install Git and bash-completion: `sudo apt-get install git bash-completion`
 2. I don't think you need to do anything else.
+
+
+## Windows with msysgit
+
+1. Download and place git-flow-completion.bash in home directory (~/ in msysgit shell)
+2. Add a .bashrc file to your home directory with the following line (or add this line to existing .bashrc file):
+
+    `source ~/git-flow-completion.bash`
