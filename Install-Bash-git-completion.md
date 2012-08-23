@@ -46,3 +46,10 @@ And add the following to your `~/.bash_profile` or `~/.profile`
         source ~/git-flow-completion.bash
 
 *Note:* The steps above have been tested to work with msysgit version 1.7.3.1 and newer, while completion does not function when tested with msysgit version 1.7.0.2. For best results, install the latest version of msysgit.
+
+## Windows with cygwin
+
+1. Download and place git-flow-completion.bash in %CYGWIN_INSTALLATION_DIR%\etc\bash_completion.d
+2. Rename it to "git-flow"
+
+Now you can autocomplete as following: "git flow init" etc.
