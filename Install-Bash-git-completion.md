@@ -33,23 +33,27 @@ And add the following to your `~/.bash_profile` or `~/.profile`
 1. Install Git and bash-completion: `sudo apt-get install git-core bash-completion`
 2. I don't think you need to do anything else.
 
+
 ## Fedora
 
 1. Install Git and bash-completion: `sudo yum install git bash-completion`
 2. I don't think you need to do anything else.
 
-## Windows with msysgit
 
-1. Download and place git-flow-completion.bash in home directory (~/ in msysgit shell)
-2. Add a .bashrc file to your home directory with the following line (or add this line to existing .bashrc file):
+## Windows
+
+### msysgit
+
+1. Download and place `git-flow-completion.bash` in home directory (`~/` in msysgit shell)
+2. Add a `.bashrc` file to your home directory with the following line (or add this line to existing `.bashrc` file):
 
         source ~/git-flow-completion.bash
 
 *Note:* The steps above have been tested to work with msysgit version 1.7.3.1 and newer, while completion does not function when tested with msysgit version 1.7.0.2. For best results, install the latest version of msysgit.
 
-## Windows with cygwin
+### Cygwin
 
-1. Download and place git-flow-completion.bash in %CYGWIN_INSTALLATION_DIR%\etc\bash_completion.d
-2. Rename it to "git-flow"
+1. Download and place `git-flow-completion.bash` in `%CYGWIN_INSTALLATION_DIR%\etc\bash_completion.d`
+2. Rename it to `git-flow`
 
-Now you can autocomplete as following: "git flow init" etc.
+Now you can autocomplete as following: `git flow init` etc.
