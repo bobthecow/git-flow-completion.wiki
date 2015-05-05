@@ -30,7 +30,7 @@ And add the following to your `~/.bash_profile` or `~/.profile`
 
 ## Ubuntu/Debian
 
-1. Install Git and bash-completion: `sudo apt-get install git-core bash-completion`
+1. Install Git and bash-completion: `sudo apt-get install git bash-completion`
 2. I don't think you need to do anything else.
 
 
