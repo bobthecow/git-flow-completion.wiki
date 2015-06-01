@@ -2,11 +2,11 @@ Expanding on bobthecow's instructions.
 
 # Ubuntu
 
-Replace /usr/share/zsh/functions/Completion/Unix/_git with the latest version available here: [[_git|http://sourceforge.net/p/zsh/code/ci/master/tree/Completion/Unix/Command/_git?format=raw]]
+Replace /usr/share/zsh/functions/Completion/Unix/_git with the latest version available here: [[_git|https://raw.githubusercontent.com/zsh-users/zsh/master/Completion/Unix/Command/_git]]
 
 # Mac OS X
 
-Replace /usr/share/zsh/x.x.xx/functions/_git with the latest version available here: [[_git|http://sourceforge.net/p/zsh/code/ci/master/tree/Completion/Unix/Command/_git?format=raw]]
+Replace /usr/share/zsh/x.x.xx/functions/_git with the latest version available here: [[_git|https://raw.githubusercontent.com/zsh-users/zsh/master/Completion/Unix/Command/_git]]
 
 ## Notes
 
