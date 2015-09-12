@@ -21,12 +21,16 @@ If you're using MacPorts, then you will need to install Git with the `+bash_comp
     
     sudo port install git +bash_completion
 
-And add the following to your `~/.bash_profile` or `~/.profile`
+Add the following to your `~/.bash_profile` or `~/.profile`
 
     if [ -f /opt/local/etc/bash_completion ]; then
         . /opt/local/etc/bash_completion
     fi
 
+You need to change the command Terminal.app uses to launch the shell in the preferences.
+
+1. Menu > Preferences > Startup, "Shells open with:"
+2. Select "Command" and enter /opt/local/bin/bash -l to switch to bash provided by MacPorts.
 
 ## Ubuntu/Debian
 
