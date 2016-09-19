@@ -28,8 +28,9 @@ If you're using MacPorts, then you will need to install Git with the `+bash_comp
 
 Add the following to your `~/.bash_profile` or `~/.profile`
 
-    if [ -f /usr/share/bash-completion/bash_completion ]; then
-        . /usr/share/bash-completion/bash_completion
+    # bash-completion
+    if [ -f /opt/local/etc/profile.d/bash_completion.sh ]; then
+        . /opt/local/etc/profile.d/bash_completion.sh
     fi
 
 You need to change the command Terminal.app uses to launch the shell in the preferences.
