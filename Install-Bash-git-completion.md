@@ -11,7 +11,7 @@ By far the easiest way to install both Git and git-completion is via [Homebrew](
 
 2. Install Git and bash-completion: `brew install git && brew install bash-completion` (Note: If this install fails with a 404 error, and you already have git installed, just remove the git part of this brew install)
 
-3. Add bash-completion to your `/Users/{{account name}}/.bash_profile`:
+3. Add bash-completion to your `~/.bash_profile`:
 
     ```
     if [ -f $(brew --prefix)/etc/bash_completion ]; then
@@ -29,7 +29,7 @@ Add the following to your `~/.bash_profile` or `~/.profile`
 
     # bash-completion
     if [ -f /opt/local/etc/profile.d/bash_completion.sh ]; then
-        . /opt/local/etc/profile.d/bash_completion.sh
+      . /opt/local/etc/profile.d/bash_completion.sh
     fi
 
 You need to change the command Terminal.app uses to launch the shell in the preferences.
