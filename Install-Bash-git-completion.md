@@ -1,7 +1,7 @@
 git-flow completion requires git-completion to work. How exactly you go about installing git-completion varies wildly from system to system, so it's hard to give exact installation instructions. 
 
 
-## OS X
+## OS X / macOS
 
 By far the easiest way to install both Git and git-completion is via [Homebrew](http://mxcl.github.com/homebrew/), so you should pick that one.
 
