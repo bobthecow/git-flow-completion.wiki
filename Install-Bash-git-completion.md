@@ -49,6 +49,10 @@ You need to change the command Terminal.app uses to launch the shell in the pref
 1. Install Git and bash-completion: `sudo yum install git bash-completion`
 2. I don't think you need to do anything else.
 
+## Arch Linux
+
+1. Install Git and bash-completion: `sudo pacman -S git bash-completion`
+2. I don't think you need to do anything else.
 
 ## Windows
 
