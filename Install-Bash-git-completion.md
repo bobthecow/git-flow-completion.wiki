@@ -14,9 +14,7 @@ By far the easiest way to install both Git and git-completion is via [Homebrew](
 3. Add bash-completion to your `~/.bash_profile`:
 
     ```
-    if [ -f `brew --prefix`/etc/bash_completion.d/git-completion.bash ]; then
-      . `brew --prefix`/etc/bash_completion.d/git-completion.bash
-    fi
+    [ -f /usr/local/etc/bash_completion ] && . /usr/local/etc/bash_completion
     ```
 
 ### MacPorts
