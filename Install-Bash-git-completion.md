@@ -35,19 +35,22 @@ You need to change the command Terminal.app uses to launch the shell in the pref
 1. Menu > Preferences > Startup, "Shells open with:"
 2. Select "Command" and enter /opt/local/bin/bash -l to switch to bash provided by MacPorts.
 
-## Ubuntu/Debian
+## Linux
+
+### Ubuntu/Debian
 
 1. Install Git and bash-completion: `sudo apt-get install git bash-completion`
 2. I don't think you need to do anything else.
-(This doesn't appear to work on Ubuntu Studio 16.04. For instance 'git flow ' TAB shows the files under bash.)
+
+_(This doesn't appear to work on Ubuntu Studio 16.04. For instance 'git flow ' TAB shows the files under bash.)_
 
 
-## Fedora
+### Fedora
 
 1. Install Git and bash-completion: `sudo yum install git bash-completion`
 2. I don't think you need to do anything else.
 
-## Arch Linux
+### Arch Linux
 
 1. Install Git and bash-completion: `sudo pacman -S git bash-completion`
 2. I don't think you need to do anything else.
