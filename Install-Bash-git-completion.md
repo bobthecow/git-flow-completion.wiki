@@ -62,6 +62,14 @@ _(This doesn't appear to work on Ubuntu Studio 16.04. For instance 'git flow ' T
 
 ## FreeBSD
 
+1. Install Git and bash-completion: `pkg install bash-completion`
+2. Add to your .bashrc:
+
+```
+[[ $PS1 && -f /usr/local/share/bash-completion/bash_completion.sh ]] && \
+	source /usr/local/share/bash-completion/bash_completion.sh
+
+```
 
 ## Windows
 
