@@ -60,6 +60,9 @@ _(This doesn't appear to work on Ubuntu Studio 16.04. For instance 'git flow ' T
 1. Install Git and bash-completion: `sudo emerge -a git bash-completion`
 2. I don't think you need to do anything else.
 
+## FreeBSD
+
+
 ## Windows
 
 ### msysgit
