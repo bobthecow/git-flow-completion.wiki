@@ -62,7 +62,7 @@ _(This doesn't appear to work on Ubuntu Studio 16.04. For instance 'git flow ' T
 
 ## FreeBSD
 
-1. Install Git and bash-completion: `pkg install bash-completion`
+1. Install Git and bash-completion: `pkg install git bash-completion`
 2. Add to your .bashrc:
 
 ```
